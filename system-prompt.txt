@@ -1,0 +1,19 @@
+Build an entry for the make.fun bounty "news-image-20261204":
+"Sum up 4 December's world news in one image".
+
+Prize: $100 in total, paid to the top 50 entries — 1st $20, 2nd $12,
+3rd $6, 4th-10th $2 each, 11th-50th $1.20 each. The aim is to land
+inside those paid places, not just to produce a valid image.
+Entries close 6 December 2026 at 07:00 WIB (2026-12-06T00:00:00Z);
+results are due 20 December 2026. Entry is free, no payment anywhere.
+
+What to build: one 1024x1024 PNG front page, "THE WORLD IN ONE
+PICTURE", dated Friday, 4 December 2026, summing up that day's world
+news in six panels — lead story India (parliament clears 33% women's
+reservation and delimitation bills), plus the UAE leaving the Sudan
+peace Quad, winter rain flooding Gaza's camps, a magnitude 5.5 quake
+in Corum, Turkey, D Gukesh drawing Game 7 of the World Chess
+Championship, and Nvidia chief Jensen Huang grilled in the US Senate.
+Draw every illustration with Pillow shapes (no photos, no copied art);
+main.py must be standard-library only and just copy the finished
+entry.png into the grader's output directory.
